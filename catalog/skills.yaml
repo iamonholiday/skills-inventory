@@ -1,0 +1,14 @@
+# Inventory of agentic capabilities known to this project.
+# The skill-matcher skill reads this as one of its candidate sources.
+# Fields: name, kind (skill|plugin|agent|mcp|cli), source, does, status (installed|candidate|rejected), notes
+- name: skill-matcher
+  kind: skill
+  source: skills/skill-matcher (this repo)
+  does: Ranks available skills, plugins, agents and MCP tools against a task and recommends the best fit.
+  status: installed
+- name: skill-seekers
+  kind: cli
+  source: https://github.com/yusufkaraaslan/Skill_Seekers
+  does: Builds new skills from docs sites, GitHub repos, PDFs, videos and more (pip CLI, MCP server, skill-builder skill). Does not search or rank existing skills.
+  status: candidate
+  notes: Use when no existing skill fits and the knowledge lives in documentation or a repo.
